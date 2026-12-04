@@ -17,7 +17,7 @@
 - 📱 Testes **iOS e Android**
 - 🤖 Automação com **Cypress** e **Selenium**
 - 💛 Amante de **JavaScript**
-- 🚀 Aprendendo **Playwright** e **Automação com Cursor IA**
+- 🚀 Aprendendo **Playwright** e **Automação com IA**
 
 ---
 
@@ -29,7 +29,6 @@
   <img src="https://img.shields.io/badge/Playwright-8e44ad?style=for-the-badge&v=2" />
   <img src="https://img.shields.io/badge/JavaScript-8e44ad?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-8e44ad?style=for-the-badge&logo=githubactions&logoColor=white&v=2" />
-  <img src="https://img.shields.io/badge/Notion-8e44ad?style=for-the-badge&logo=notion&logoColor=white&v=2" />
 </p>
 
 ---
