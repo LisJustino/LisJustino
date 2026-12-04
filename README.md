@@ -26,10 +26,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Cypress-8e44ad?style=for-the-badge&logo=cypress&logoColor=white" />
   <img src="https://img.shields.io/badge/Selenium-8e44ad?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-8e44ad?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Playwright-8e44ad?style=for-the-badge&v=2" />
   <img src="https://img.shields.io/badge/JavaScript-8e44ad?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-8e44ad?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Notion-8e44ad?style=for-the-badge&logo=notion&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-8e44ad?style=for-the-badge&logo=githubactions&logoColor=white&v=2" />
+  <img src="https://img.shields.io/badge/Notion-8e44ad?style=for-the-badge&logo=notion&logoColor=white&v=2" />
 </p>
 
 ---
@@ -47,6 +47,6 @@
     <img src="https://img.shields.io/badge/Gmail-8e44ad?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/elisa-justino/">
-    <img src="https://img.shields.io/badge/LinkedIn-8e44ad?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LinkedIn-8e44ad?style=for-the-badge&v=2" />
   </a>
 </p>
